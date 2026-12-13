@@ -1,0 +1,3 @@
+# Fractal Dimension PD
+
+Initialize
