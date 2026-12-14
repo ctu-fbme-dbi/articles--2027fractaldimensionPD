@@ -1,0 +1,54 @@
+make_figures.R run 2026-12-14 19:51:16 
+
+FD files loaded: p90_std, p95_std, p95_fine, p95_coarse, p99_std 
+sign fix: BIOPD152 datscan_put_dx_2 2.66 -> -2.66 
+sign fix: BIOPD161 datscan_cau_sin_2 1.81 -> -1.81 
+sign fix: BIOPD152 datscan_put_dx_2 2.66 -> -2.66 
+sign fix: BIOPD161 datscan_cau_sin_2 1.81 -> -1.81 
+Fallback REDCap CSV (redcap_all.csv): supplemented age=+306, sex=+306, EHI=+296, DaTscan=+23, UPDRS=+13 
+CHECK DaTscan Caudate nucleus: RBD173 
+CHECK DaTscan Anterior putamen: RBD090 
+Analysed: HC 48, iRBD 26, PD 49 
+Available TIV: 122/123; Available EHI: 120/123 
+saved table  flow_counts 
+saved table  Table1_demographics 
+Age ANOVA p = 0.001; sex chi2 p = 0.040; TIV ANOVA p = 0.175; EHI KW p = 0.970; UPDRS total KW p = < 0.001; UPDRS III KW p = < 0.001; tremor KW p = < 0.001 
+saved table  Table2a_descriptives 
+saved table  Table2b_group_models 
+Hemisphere: D2 RH-LH = 0.025, p = < 0.001; extent RH/LH = +8.7%, p = < 0.001 
+D2 vs retained voxels: rho = 0.60 
+D2 vs TIV: rho = 0.02, p = 0.756 
+saved figure Fig3_group_D2_extent 
+saved table  Table3_D2_DAT_primary 
+saved table  TableS2_D2_DAT_all_pairings 
+D2-DAT PD Striatum          n=47 rho=-0.36 p=0.012 FDR=0.020 
+D2-DAT PD Caudate nucleus   n=47 rho=-0.42 p=0.003 FDR=0.009 
+D2-DAT PD Putamen           n=47 rho=-0.29 p=0.048 FDR=0.061 
+D2-DAT PD Anterior putamen  n=38 rho=-0.46 p=0.003 FDR=0.009 
+D2-DAT PD Posterior putamen n=38 rho=-0.26 p=0.118 FDR=0.118 
+D2-DAT iRBD Striatum          n=26 rho=-0.10 p=0.637 FDR=0.970 
+D2-DAT iRBD Caudate nucleus   n=26 rho=-0.10 p=0.616 FDR=0.970 
+D2-DAT iRBD Putamen           n=26 rho=0.01 p=0.970 FDR=0.970 
+D2-DAT iRBD Anterior putamen  n=26 rho=0.03 p=0.877 FDR=0.970 
+D2-DAT iRBD Posterior putamen n=26 rho=-0.18 p=0.386 FDR=0.970 
+saved figure Fig4_D2_vs_DAT 
+saved table  Table4_UPDRS 
+saved table  TableS4_DAT_vs_UPDRS_all_regions 
+saved figure Fig6_D2_vs_UPDRS 
+Laterality: concordant 41/44; SBR vs motor rho=-0.80 p=< 0.001; SBR vs D2 rho=0.25 p=0.095 
+saved table  TableS5_laterality 
+saved figure Fig5_laterality 
+saved table  TableS6_EHI_correlations 
+EHI correlations computed (saved TableS6_EHI_correlations.csv) 
+  EHI PD | Tractogram extent asymmetry (LH - RH) n=47 rho=-0.35 p=0.016 FDR=0.159 
+saved figure FigS1_threshold_sensitivity 
+saved table  TableS1a_threshold_fit 
+saved table  TableS1b_group_models_by_threshold_boxset 
+saved figure FigS2_D2_vs_retained_voxels 
+saved figure FigS3_fit_quality 
+saved table  TableS1c_fit_quality_tests 
+saved table  TableS3_MRI_SPECT_interval 
+MRI-SPECT interval: median 17 days; > 30 days in 21 of 73 
+
+
+Done.
