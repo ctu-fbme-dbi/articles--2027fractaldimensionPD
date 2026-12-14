@@ -1,6 +1,8 @@
 ---
 title: "Fractal Dimension Analysis"
-format: html
+format:
+  html:
+    embed-resources: true
 ---
 
 ```{r}

@@ -6,7 +6,7 @@ The repository is organized to support computational reproducibility while prote
 
 Open the full interactive report:
 
-[Analysis report](./reports/analysis.html)
+[Analysis report](https://htmlpreview.github.io/?https://github.com/ctu-fbme-dbi/articles--2027fractaldimensionPD/blob/main/reports/analysis.html)
 
 Repository contents
 
